@@ -47,10 +47,10 @@ export function Footer() {
               <Image
                 src="/assets/logos/excegee-logo-icon.png"
                 alt="Excegee logo"
-                width={30}
-                height={30}
+                width={35}
+                height={35}
               />
-              <span className="text-xl font-semibold text-white">Excegee</span>
+              <span className="text-xl font-semibold text-white">EXCEGEE</span>
             </div>
             <p className="text-gray-400 mb-6">
               Building excellence since 2024. Your trusted partner in real

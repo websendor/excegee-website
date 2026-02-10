@@ -15,7 +15,7 @@ const contactInfo = [
   {
     icon: Mail,
     title: "Email",
-    details: "info@buildcraft.com",
+    details: "info@excegee.com",
     link: "mailto:info@excegee.com",
   },
   {
