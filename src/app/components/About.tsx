@@ -32,7 +32,7 @@ export function About() {
           {/* Content */}
           <div>
             <h2 className="text-3xl sm:text-4xl text-gray-900 mb-6">
-              Building Excellence Since 1999
+              Building Excellence Since 2024
             </h2>
             <p className="text-lg text-gray-600 mb-6">
               Excegee is a leading real estate and construction company
