@@ -35,7 +35,7 @@ export function About() {
               Building Excellence Since 1999
             </h2>
             <p className="text-lg text-gray-600 mb-6">
-              BuildCraft is a leading real estate and construction company
+              Excegee is a leading real estate and construction company
               dedicated to delivering exceptional projects. With decades of
               experience, we've established ourselves as a trusted partner for
               residential, commercial, and industrial developments.
