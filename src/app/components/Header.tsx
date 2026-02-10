@@ -45,7 +45,7 @@ export function Header() {
                 {item.name}
               </a>
             ))}
-            <Button className="bg-brand-gold hover:bg-brand-blue cursor-pointer">
+            <Button className="bg-brand-gold hover:bg-brand-gold/90 cursor-pointer">
               Get Quote
             </Button>
           </div>
