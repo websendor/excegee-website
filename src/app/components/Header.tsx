@@ -25,8 +25,8 @@ export function Header() {
             <Image
               src="/assets/logos/excegee-logo-icon.png"
               alt="Excegee logo"
-              width={25}
-              height={25}
+              width={30}
+              height={30}
             />
 
             <span className="text-xl font-semibold text-brand-blue">
@@ -76,7 +76,9 @@ export function Header() {
                 {item.name}
               </a>
             ))}
-            <Button className="w-full">Get Quote</Button>
+            <Button className="bg-brand-gold hover:bg-brand-gold/90 cursor-pointer w-full">
+              Get Quote
+            </Button>
           </div>
         )}
       </nav>
