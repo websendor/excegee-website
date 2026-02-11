@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Professional Website Demo",
     description: "Premier real estate development and construction services",
-    images: ["/og-demo.jpg"],
+    images: ["/og-image.jpg"],
   },
 };
 
