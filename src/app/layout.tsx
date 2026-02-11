@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     siteName: "EXCEGEE",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.gif",
         width: 1200,
         height: 630,
         alt: "Website Preview",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Professional Website Demo",
     description: "Premier real estate development and construction services",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.gif"],
   },
 };
 
