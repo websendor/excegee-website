@@ -14,13 +14,43 @@ import { Footer } from "./components/Footer";
 //   subsets: ["latin"],
 // });
 
+// export const metadata: Metadata = {
+//   title: "Execgee Estate Company Limited",
+//   description: "Premier real estate development and construction services",
+//   openGraph: {
+//     title: "Execgee Estate Company Limited",
+//     description: "Premier real estate development and construction services",
+//     images: "/assets/logos/open-graph.png",
+//   },
+// };
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://excegee-website.vercel.app"),
+
   title: "Execgee Estate Company Limited",
   description: "Premier real estate development and construction services",
+
   openGraph: {
     title: "Execgee Estate Company Limited",
     description: "Premier real estate development and construction services",
-    images: "/assets/logos/excegee-logo.png",
+    url: "https://excegee-website.vercel.app",
+    siteName: "EXCEGEE",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Website Preview",
+      },
+    ],
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Professional Website Demo",
+    description: "Premier real estate development and construction services",
+    images: ["/og-demo.jpg"],
   },
 };
 
